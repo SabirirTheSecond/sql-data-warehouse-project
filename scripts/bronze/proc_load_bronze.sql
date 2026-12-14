@@ -1,3 +1,21 @@
+/*
+=====================================================
+Stored Procedure: Load Bronze Layer (source -> bronze)
+=====================================================
+Script Purpose: Loads daata into 'bronze' schema from external csv files.	
+	It performs the following actions:
+	-Truncates the bronze tables before loading data.
+	-Uses the "COPY" command to load data from csv files to bronze tables.
+
+Parameters: None.
+	This stored procedure does not accept any parameter or return any values.
+
+Usage Example: 
+	CALL bronze.load();
+=====================================================	
+*/
+
+
 CREATE OR REPLACE PROCEDURE bronze.load() 
 LANGUAGE plpgsql
 AS $$
